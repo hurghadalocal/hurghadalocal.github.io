@@ -126,6 +126,7 @@
         <li><b dir="ltr">1000+</b><span class="lang-ar">غطسة</span><span class="lang-en">dives</span></li>
         <li><b dir="ltr">PADI</b><span class="lang-ar">Open Water</span><span class="lang-en">Open Water</span></li>
         <li><b dir="ltr">AR / EN</b><span class="lang-ar">عربي وإنجليزي</span><span class="lang-en">Arabic and English</span></li>
+        <li id="visit-card" style="display:none"><b dir="ltr" id="visit-count"></b><span class="lang-ar">زيارة للموقع</span><span class="lang-en">visits to the site</span></li>
       </ul>
     </div>
   </section>
@@ -292,14 +293,26 @@
 
 <script src="assets/app.js"></script>
 
-<!-- VISITOR COUNTER PLACEHOLDER (GoatCounter). Nothing is loaded here yet, so the page sends no
-     data anywhere and shows no number. When Abdulrahman has created a free GoatCounter account,
-     replace MYCODE below with his site code and uncomment these two lines:
+<script>
+(function () {
+  var card = document.getElementById('visit-card');
+  var out = document.getElementById('visit-count');
+  if (!card || !out || !window.fetch) return;
+  fetch('https://hurghadalocal.goatcounter.com/counter/TOTAL.json', { credentials: 'omit' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      var n = d && d.count;
+      if (n === undefined || n === null) return;
+      n = String(n).replace(/[^0-9]/g, '');
+      if (!n) return;
+      out.textContent = n;
+      card.style.display = '';
+    })
+    .catch(function () {});
+})();
+</script>
 
-<script data-goatcounter="https://MYCODE.goatcounter.com/count"
+<script data-goatcounter="https://hurghadalocal.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
-
-     The counter lives on his GoatCounter dashboard, not on this page. Do not add any other
-     analytics script here. -->
 </body>
 </html>
