@@ -15,7 +15,8 @@
 <meta property="og:title" content="Hurghada Local | الغردقة لوكال">
 <meta property="og:description" content="Hurghada from someone who works on the water. Boat trips, hotels, prices, safari and diving, in Arabic and English.">
 <meta property="og:url" content="https://hurghadalocal.github.io/">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://hurghadalocal.github.io/assets/hero-luxury-yacht.jpg">
 <meta name="twitter:title" content="Hurghada Local | الغردقة لوكال">
 <meta name="twitter:description" content="Hurghada from someone who works on the water. Boat trips, hotels, prices, safari and diving, in Arabic and English.">
 
@@ -52,6 +53,30 @@
   ]
 }
 </script>
+<style>
+.hero-art{position:relative;aspect-ratio:3/2;margin:0;overflow:hidden}
+.hero-art .slide{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .9s ease;will-change:opacity}
+.hero-art .slide.is-on{opacity:1}
+.hero-art .slide img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.hero-art .slide-cap{position:absolute;inset-inline-start:14px;bottom:14px;max-width:calc(100% - 28px);display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.hero-art .cap-credit{color:inherit;opacity:.72;text-decoration:none;font-size:11px;border-inline-start:1px solid rgba(255,255,255,.35);padding-inline-start:6px}
+.photos{padding-block:clamp(46px,7vw,86px)}
+.photo-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.photo{margin:0;background:#fff;border:1px solid rgba(11,42,50,.10);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.photo figcaption{padding:12px 14px 14px;font-size:14px;line-height:1.65;color:#45646d}
+.photo .credit{display:block;margin-top:7px;font-size:11.5px;line-height:1.5;color:#7b9298}
+.photo .credit a{color:inherit;text-decoration:underline}
+.vid-thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.guide-strip{padding-block:clamp(28px,4vw,44px);background:var(--sand);border-block:1px solid var(--sand-2)}
+.guide-strip-in{display:flex;flex-wrap:wrap;align-items:center;gap:14px;justify-content:space-between}
+.guide-strip p{margin:0;font-size:15px;line-height:1.7;color:#45646d}
+.guide-strip b{color:var(--ink)}
+.credits{margin-top:16px;font-size:12px;line-height:1.7;color:#7b9298}
+.credits a{color:inherit}
+@media(max-width:720px){.photo-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.hero-art .slide{transition:none}}
+</style>
 </head>
 <body>
 
@@ -114,44 +139,35 @@
         </div>
       </div>
 
-      <div class="hero-art" aria-hidden="true">
-        <svg class="scene" viewBox="0 0 640 480" preserveAspectRatio="xMidYMid slice">
-          <defs>
-            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#0b3440"/><stop offset=".55" stop-color="#14707a"/><stop offset="1" stop-color="#1e9aa0"/>
-            </linearGradient>
-            <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#0d5f6a"/><stop offset="1" stop-color="#072830"/>
-            </linearGradient>
-            <linearGradient id="dune" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#f2d8ab"/><stop offset="1" stop-color="#d9ab6b"/>
-            </linearGradient>
-            <radialGradient id="sun" cx=".5" cy=".5" r=".5">
-              <stop offset="0" stop-color="#ffe9c2" stop-opacity=".95"/><stop offset="1" stop-color="#ffd79a" stop-opacity="0"/>
-            </radialGradient>
-          </defs>
-          <rect width="640" height="480" fill="url(#sky)"/>
-          <circle cx="430" cy="150" r="130" fill="url(#sun)"/>
-          <circle cx="430" cy="150" r="34" fill="#ffeccb" opacity=".9"/>
-          <path d="M0 250c90-26 150-6 220 6 70 12 140 4 210-12 60-14 130-16 210 4v40H0z" fill="url(#dune)" opacity=".95"/>
-          <path d="M0 268c90-22 150-4 220 8 70 12 140 4 210-10 60-12 130-14 210 6v30H0z" fill="#c9975a" opacity=".55"/>
-          <path d="M0 296h640v184H0z" fill="url(#sea)"/>
-          <g stroke="#7fd3d4" stroke-opacity=".45" fill="none" stroke-width="3" stroke-linecap="round">
-            <path d="M40 330c30-10 60 10 90 0s60 10 90 0"/>
-            <path d="M320 352c30-10 60 10 90 0s60 10 90 0"/>
-            <path d="M90 392c34-12 68 12 102 0s68 12 102 0"/>
-            <path d="M360 424c30-10 60 10 90 0s60 10 90 0"/>
-            <path d="M120 448c30-10 60 10 90 0s60 10 90 0"/>
-          </g>
-          <g transform="translate(232 292)">
-            <path d="M0 26h96l-14 18H14z" fill="#0a2b33"/>
-            <path d="M46 26V2l30 24z" fill="#f6ecdc"/>
-            <path d="M42 26V8l-22 18z" fill="#e9d6b8"/>
-            <path d="M48 2v24" stroke="#0a2b33" stroke-width="3"/>
-          </g>
-        </svg>
-        <span class="scene-chip lang-ar">الغردقة، البحر الأحمر</span>
-        <span class="scene-chip lang-en">Hurghada, Red Sea</span>
+      <div class="hero-art" id="heroCarousel" role="group" aria-label="صور من الغردقة">
+      <figure class="slide is-on">
+        <img src="assets/hero-luxury-yacht.jpg" width="1200" height="800" alt="يخت كبير واقف على مية فيروزية" fetchpriority="high" decoding="async">
+        <figcaption class="scene-chip slide-cap"><span class="lang-ar">يخت كبير على مية فيروزية</span><span class="lang-en">A large yacht on turquoise water</span> <a class="cap-credit" href="https://unsplash.com/photos/luxury-yacht-anchored-in-clear-turquoise-ocean-water-aDAl_ru9-QU" target="_blank" rel="noopener">Unsplash License</a></figcaption>
+      </figure>
+      <figure class="slide">
+        <img src="assets/hero-marina-aerial.jpg" width="1200" height="800" alt="مارينا الغردقة من فوق، مراكب ويخوت واقفة في المية" loading="lazy" decoding="async">
+        <figcaption class="scene-chip slide-cap"><span class="lang-ar">مارينا الغردقة من فوق</span><span class="lang-en">Hurghada Marina from above</span> <a class="cap-credit" href="https://commons.wikimedia.org/wiki/File:Hurghada_Yacht_Marina.jpg" target="_blank" rel="noopener">Michael Botros · CC BY 4.0</a></figcaption>
+      </figure>
+      <figure class="slide">
+        <img src="assets/hero-superyacht-bay.jpg" width="1200" height="800" alt="يخت كبير أبيض واقف في خليج" loading="lazy" decoding="async">
+        <figcaption class="scene-chip slide-cap"><span class="lang-ar">يخت كبير في خليج</span><span class="lang-en">A large yacht in a bay</span> <a class="cap-credit" href="https://unsplash.com/photos/a-luxurious-white-yacht-moored-in-a-scenic-bay-VkplOkPf59g" target="_blank" rel="noopener">Unsplash License</a></figcaption>
+      </figure>
+      <figure class="slide">
+        <img src="assets/hurghada-safari.jpg" width="900" height="600" alt="قافلة جمال في صحراء الغردقة مع سياح" loading="lazy" decoding="async">
+        <figcaption class="scene-chip slide-cap"><span class="lang-ar">السفاري في صحرا الغردقة</span><span class="lang-en">The safari in the Hurghada desert</span> <a class="cap-credit" href="https://commons.wikimedia.org/wiki/File:Hurghada_desert_by_Hatem_Moushir_45.JPG" target="_blank" rel="noopener">Hatem Moushir · CC BY-SA 4.0</a></figcaption>
+      </figure>
+      <figure class="slide">
+        <img src="assets/hero-bazaar.jpg" width="1200" height="800" alt="بازار الدهار في الغردقة، محلات هدايا ومشغولات وناس ماشية" loading="lazy" decoding="async">
+        <figcaption class="scene-chip slide-cap"><span class="lang-ar">البازار في الدهار</span><span class="lang-en">The bazaar in El Dahar</span> <a class="cap-credit" href="https://commons.wikimedia.org/wiki/File:Hurghada_Altstadt_04.jpg" target="_blank" rel="noopener">Olaf Tausch · CC BY 3.0</a></figcaption>
+      </figure>
+      <figure class="slide">
+        <img src="assets/hurghada-fishmarket.jpg" width="1200" height="800" alt="سوق السمك في الغردقة، محلات سمك وناس واقفة" loading="lazy" decoding="async">
+        <figcaption class="scene-chip slide-cap"><span class="lang-ar">سوق السمك</span><span class="lang-en">The fish market</span> <a class="cap-credit" href="https://commons.wikimedia.org/wiki/File:Fish_Market_%E2%80%93_Hurghada_2024-11-17_68943f01eedf.jpg" target="_blank" rel="noopener">Krille von Stralau · CC BY 4.0</a></figcaption>
+      </figure>
+      <figure class="slide">
+        <img src="assets/hurghada-downtown-night-b.jpg" width="900" height="600" alt="شارع في وسط الغردقة بالليل فيه محلات وكافيهات وناس" loading="lazy" decoding="async">
+        <figcaption class="scene-chip slide-cap"><span class="lang-ar">وسط البلد بالليل</span><span class="lang-en">Downtown at night</span> <a class="cap-credit" href="https://commons.wikimedia.org/wiki/File:Hurdaga_downtown.jpg" target="_blank" rel="noopener">Mohamed Ouda · CC BY-SA 4.0</a></figcaption>
+      </figure>
       </div>
     </div>
   </section>
@@ -220,6 +236,94 @@
     </div>
   </section>
 
+  <section id="photos" class="photos">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow lang-ar">صور</p>
+        <p class="eyebrow lang-en">Photos</p>
+        <h2 class="lang-ar">الغردقة زي ما هي</h2>
+        <h2 class="lang-en">Hurghada as it is</h2>
+      </div>
+      <div class="photo-grid">
+        <figure class="photo">
+          <img src="assets/hurghada-beach.jpg" width="900" height="600" loading="lazy" decoding="async" alt="شاطئ الغردقة في الصبح ومراكب في البحر الأحمر">
+          <figcaption>
+            <span class="lang-ar">الشاطئ في الصبح، والبحر اللي بشتغل عليه كل يوم.</span>
+            <span class="lang-en">The beach in the morning, and the water I work on every day.</span>
+            <span class="credit" dir="ltr">Ad Meskens · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Hurghada_beach_01.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></span>
+          </figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="assets/hero-marina-aerial.jpg" width="900" height="600" loading="lazy" decoding="async" alt="يخوت ومراكب واقفة في مارينا الغردقة">
+          <figcaption>
+            <span class="lang-ar">المارينا، مراكب واقفة وناس بتمشي على الرصيف.</span>
+            <span class="lang-en">The marina: boats in a row, people walking the pontoon.</span>
+            <span class="credit" dir="ltr">1stTam3r · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Hurghada_Marina_for_yachts.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></span>
+          </figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="assets/hurghada-bazaar.jpg" width="900" height="600" loading="lazy" decoding="async" alt="بازار الدهار في الغردقة، محلات هدايا ومشغولات">
+          <figcaption>
+            <span class="lang-ar">البازار في الدهار، هدايا ومشغولات على الرصيف.</span>
+            <span class="lang-en">The El Dahar bazaar, gifts and trinkets along the pavement.</span>
+            <span class="credit" dir="ltr">Olaf Tausch · <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Hurghada_Altstadt_04.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></span>
+          </figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="assets/hurghada-fishmarket.jpg" width="900" height="600" loading="lazy" decoding="async" alt="سوق السمك في الغردقة">
+          <figcaption>
+            <span class="lang-ar">سوق السمك، اللي البلد بتشتري منه.</span>
+            <span class="lang-en">The fish market, where the town buys its fish.</span>
+            <span class="credit" dir="ltr">Krille von Stralau · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Fish_Market_%E2%80%93_Hurghada_2024-11-17_68943f01eedf.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></span>
+          </figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="assets/hurghada-safari.jpg" width="900" height="600" loading="lazy" decoding="async" alt="قافلة جمال في صحراء الغردقة مع سياح">
+          <figcaption>
+            <span class="lang-ar">السفاري في الصحرا، والخط كله على الجمال.</span>
+            <span class="lang-en">The desert safari, the whole line on camels.</span>
+            <span class="credit" dir="ltr">Hatem Moushir · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Hurghada_desert_by_Hatem_Moushir_45.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></span>
+          </figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="assets/hurghada-downtown-night-b.jpg" width="900" height="600" loading="lazy" decoding="async" alt="شارع في وسط الغردقة بالليل فيه محلات وكافيهات وناس">
+          <figcaption>
+            <span class="lang-ar">وسط البلد بالليل: محلات وكافيهات وناس لآخر اليوم.</span>
+            <span class="lang-en">Downtown at night: shops, cafes, and people out late.</span>
+            <span class="credit" dir="ltr">Mohamed Ouda · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Hurdaga_downtown.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></span>
+          </figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="assets/hurghada-dahar-day.jpg" width="900" height="600" loading="lazy" decoding="async" alt="شارع في الدهار وسط الغردقة في النهار">
+          <figcaption>
+            <span class="lang-ar">الدهار في النهار، وسط البلد القديم.</span>
+            <span class="lang-en">El Dahar by day, the old downtown.</span>
+            <span class="credit" dir="ltr">1089hruskapetr · <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Dahar_centrum_,_m%C3%ADstn%C3%AD_%C4%8D%C3%A1stHurghady_-_panoramio.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></span>
+          </figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="assets/hurghada-boats-paradise.jpg" width="900" height="600" loading="lazy" decoding="async" alt="مراكب واقفة في البحر جنب جزيرة في الغردقة">
+          <figcaption>
+            <span class="lang-ar">مراكب واقفة في البحر، والجزيرة وراها.</span>
+            <span class="lang-en">Boats moored off the island, the way a day on the water starts.</span>
+            <span class="credit" dir="ltr">kallerna · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Boats_near_Paradise_Island,_Hurghada.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></span>
+          </figcaption>
+        </figure>
+      </div>
+      <p class="credits" dir="ltr">Every photo on this page comes from Wikimedia Commons under a free licence or from Unsplash under the Unsplash License, cropped and resized here, and each one belongs to its photographer. Credits are on the photo itself.</p>
+    </div>
+  </section>
+
+  <section class="guide-strip">
+    <div class="wrap guide-strip-in">
+      <p class="lang-ar"><b>دليل الغردقة 2027</b> — دليل مكتوب عن الغردقة، بالعربي والإنجليزي.</p>
+      <p class="lang-en"><b>The Hurghada Guide 2027</b> — a written guide to Hurghada, in Arabic and English.</p>
+      <a class="btn btn-sand" href="https://abdomady.gumroad.com/l/hurghada-guide-2027" target="_blank" rel="noopener"><span class="lang-ar">شوف الدليل</span><span class="lang-en">Get the guide</span></a>
+      <a class="btn btn-ghost" href="https://abdomady.gumroad.com/l/hurghada-2027" target="_blank" rel="noopener">English edition</a>
+      <a class="btn btn-wa" href="https://wa.me/201003051406" target="_blank" rel="noopener"><span class="lang-ar">اسألني على واتساب</span><span class="lang-en">Ask me on WhatsApp</span></a>
+    </div>
+  </section>
+
   <section id="book" class="book">
     <div class="wrap">
       <div class="book-in">
@@ -256,15 +360,25 @@
         </a>
       </div>
       <div class="vid-grid">
-        <a class="vid" href="https://youtu.be/f5YFpgTkJu0" target="_blank" rel="noopener">
-          <span class="vid-thumb"><span class="play" aria-hidden="true"></span><span class="dur">4:12</span></span>
-          <span class="vid-title" dir="rtl">السفاري في الغردقة: إزاي تختارها وإيه اللي تستناه</span>
+        <a class="vid" href="https://www.youtube.com/watch?v=rVck_PO_JI4" target="_blank" rel="noopener">
+          <span class="vid-thumb"><img src="assets/yt-rVck_PO_JI4.jpg" width="640" height="360" loading="lazy" decoding="async" alt="إزاي تصرف أقل في الغردقة"><span class="play" aria-hidden="true"></span></span>
+          <span class="vid-title" dir="rtl">إزاي تصرف أقل في الغردقة؟ تسع قرارات بتوفر من غير ما تخسر المتعة</span>
           <span class="vid-sub lang-ar">الفيديو الطويل</span><span class="vid-sub lang-en">Full episode</span>
         </a>
-        <a class="vid" href="https://www.youtube.com/shorts/1aRBlqujaak" target="_blank" rel="noopener">
-          <span class="vid-thumb"><span class="play" aria-hidden="true"></span><span class="dur">0:29</span></span>
-          <span class="vid-title" dir="rtl">قبل ما تركب الدراجة الرباعية في الصحرا اسأل السؤال ده</span>
-          <span class="vid-sub lang-ar">شورت</span><span class="vid-sub lang-en">Short</span>
+        <a class="vid" href="https://www.youtube.com/watch?v=gIdMLT_47F8" target="_blank" rel="noopener">
+          <span class="vid-thumb"><img src="assets/yt-gIdMLT_47F8.jpg" width="640" height="360" loading="lazy" decoding="async" alt="إزاي تتنقل في الغردقة"><span class="play" aria-hidden="true"></span></span>
+          <span class="vid-title" dir="rtl">إزاي تتنقل في الغردقة؟ التاكسي والميكروباص والمشاوير</span>
+          <span class="vid-sub lang-ar">الفيديو الطويل</span><span class="vid-sub lang-en">Full episode</span>
+        </a>
+        <a class="vid" href="https://www.youtube.com/watch?v=2OpYcqL2Gtg" target="_blank" rel="noopener">
+          <span class="vid-thumb"><img src="assets/yt-2OpYcqL2Gtg.jpg" width="640" height="360" loading="lazy" decoding="async" alt="فين تنزل في الغردقة"><span class="play" aria-hidden="true"></span></span>
+          <span class="vid-title" dir="rtl">فين تنزل في الغردقة؟ المنطقة قبل الفندق</span>
+          <span class="vid-sub lang-ar">الفيديو الطويل</span><span class="vid-sub lang-en">Full episode</span>
+        </a>
+        <a class="vid" href="https://www.youtube.com/watch?v=u4nfSYEKwus" target="_blank" rel="noopener">
+          <span class="vid-thumb"><img src="assets/yt-u4nfSYEKwus.jpg" width="640" height="360" loading="lazy" decoding="async" alt="أحسن وقت تروح الغردقة"><span class="play" aria-hidden="true"></span></span>
+          <span class="vid-title" dir="rtl">أحسن وقت تروح الغردقة: الشهر بشهر (الجو والمية والزحمة)</span>
+          <span class="vid-sub lang-ar">الفيديو الطويل</span><span class="vid-sub lang-en">Full episode</span>
         </a>
         <a class="vid vid-more" href="https://www.youtube.com/@abdulrahmanconsul8467" target="_blank" rel="noopener">
           <span class="vid-thumb more"><span class="plus" aria-hidden="true">+</span></span>
@@ -357,5 +471,20 @@
 
 <script data-goatcounter="https://hurghadalocal.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
+<script>
+(function () {
+  var box = document.getElementById('heroCarousel');
+  if (!box || !box.querySelectorAll) return;
+  var slides = box.querySelectorAll('.slide');
+  if (slides.length < 2) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var i = 0;
+  setInterval(function () {
+    slides[i].classList.remove('is-on');
+    i = (i + 1) % slides.length;
+    slides[i].classList.add('is-on');
+  }, 5500);
+})();
+</script>
 </body>
 </html>
